@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Pacifico&family=PT+Sans:wght@400;700&family=Righteous&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Bookmarker</title>
+  </head>
+  <body>
+    <main class="container">
+      <h1><span>Bookmarker</span></h1>
+
+      <hr />
+
+      <h2>
+        <i class="fa-solid fa-bookmark"></i>
+        Bookmark your favorite sites
+        <i class="fa-solid fa-bookmark"></i>
+      </h2>
+
+      <div class="form">
+        <label for="siteName"
+          ><i class="fa-solid fa-book-bookmark"></i> Site Name</label
+        >
+        <input
+          type="text"
+          id="siteName"
+          placeholder="Bookmark Name"
+          class="form-control"
+        />
+        <p id="nameError" class="error" hidden>
+          الاسم لازم يكون من 3 لـ 30 حرف
+        </p>
+
+        <label for="siteUrl"><i class="fa-solid fa-link"></i> Site URL</label>
+        <input
+          type="text"
+          id="siteUrl"
+          placeholder="Website URL"
+          class="form-control"
+        />
+        <p id="urlError" class="error" hidden>
+          اكتب لينك صحيح، مثلًا facebook.com
+        </p>
+        <button id="submitBtn" class="btn btn-submit">Submit</button>
+      </div>
+
+      <hr />
+
+      <table>
+        <thead>
+          <tr>
+            <th>Index</th>
+            <th>Website Name</th>
+            <th>Visit</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </main>
+
+    <script src="js/bootstrap.bundle.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
